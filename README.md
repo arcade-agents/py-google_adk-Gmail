@@ -209,6 +209,19 @@ The following tools require human confirmation before execution:
 - `Gmail_UpdateDraftEmail`
 - `Gmail_WriteDraftEmail`
 - `Gmail_WriteDraftReplyEmail`
+- `Gmail_ArchiveEmail`
+- `Gmail_ArchiveEmails`
+- `Gmail_ChangeThreadLabels`
+- `Gmail_CreateForwardDraft`
+- `Gmail_DeleteLabel`
+- `Gmail_ForwardEmail`
+- `Gmail_LabelEmails`
+- `Gmail_MarkEmails`
+- `Gmail_ReportSpam`
+- `Gmail_RestoreEmails`
+- `Gmail_SetThreadTrashStatus`
+- `Gmail_UnsubscribeFromEmail`
+- `Gmail_UpdateLabel`
 
 
 ## Getting Started

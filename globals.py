@@ -204,4 +204,4 @@ Final Answer: I found 3 messages from alice@example.com (most recent subject: "P
 
 Use this prompt as the operational instructions for the ReAct Gmail agent. Always follow the ReAct messaging pattern (Thought -> Action -> Observation -> Thought -> ... -> Final Answer) and follow the workflows and safety rules above.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['Gmail_ChangeEmailLabels', 'Gmail_CreateLabel', 'Gmail_DeleteDraftEmail', 'Gmail_ReplyToEmail', 'Gmail_SendDraftEmail', 'Gmail_SendEmail', 'Gmail_TrashEmail', 'Gmail_UpdateDraftEmail', 'Gmail_WriteDraftEmail', 'Gmail_WriteDraftReplyEmail']
+ENFORCE_HUMAN_CONFIRMATION = ['Gmail_ChangeEmailLabels', 'Gmail_CreateLabel', 'Gmail_DeleteDraftEmail', 'Gmail_ReplyToEmail', 'Gmail_SendDraftEmail', 'Gmail_SendEmail', 'Gmail_TrashEmail', 'Gmail_UpdateDraftEmail', 'Gmail_WriteDraftEmail', 'Gmail_WriteDraftReplyEmail', 'Gmail_ArchiveEmail', 'Gmail_ArchiveEmails', 'Gmail_ChangeThreadLabels', 'Gmail_CreateForwardDraft', 'Gmail_DeleteLabel', 'Gmail_ForwardEmail', 'Gmail_LabelEmails', 'Gmail_MarkEmails', 'Gmail_ReportSpam', 'Gmail_RestoreEmails', 'Gmail_SetThreadTrashStatus', 'Gmail_UnsubscribeFromEmail', 'Gmail_UpdateLabel']
